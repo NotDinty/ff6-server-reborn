@@ -2,7 +2,7 @@
 
 **Custom Private Server for Fast & Furious 6: The Game**
 
-> Based on the original **ff6-server** project (v0.1.2 / v0.1.3), extended with full support for **v4.1.2 (4.1.50541)** and **v3.4.1**, live events, online matchmaking, Gacha, and economy systems.
+> Based on the original **ff6-server** project v0.1.3, extended with full support for **v4.1.2** and **v3.4.1**, live events, online matchmaking, Gacha, and economy systems.
 
 This server is built with Node.js 10+ in mind. Node.js versions 10 to 25 have been tested as working with no issues.<br>
 I do not recommend exposing this server to the public web yet, as it is designed primarily for local/private play.
