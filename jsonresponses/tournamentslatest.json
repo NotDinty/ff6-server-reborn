@@ -1,0 +1,31 @@
+{
+    "result": {
+        "id": "133770",
+        "name": "Circuit, Drift & Speed",
+        "message": "Lap, Drift Circuit & Speed Trap!",
+        "starts": 1767225600,
+        "ends": 1893456000,
+        "rank": 1,
+        "ended": false,
+        "score": 100,
+        "isTestTrackEvent": true,
+        "racemodes": [
+            "d_racewars_drift",
+            "d_racewars_trial_2_1",
+            "d_racewars_trial_2_2"
+        ],
+        "racetypes": [
+            "drift_lap",
+            "speed_trap",
+            "lap"
+        ],
+        "min": 1,
+        "max": 10,
+        "prizes": 5,
+        "messages": 2,
+        "restXp": {
+            "current": 50,
+            "enabled": false
+        }
+    }
+}

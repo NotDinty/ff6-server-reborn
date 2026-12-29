@@ -1,0 +1,88 @@
+{
+  "result": [
+    {
+      "tuning": {
+        "showdefaultcarasowned": true,
+        "storecurrencybonusinpercentage": true,
+        "grantfuelonlevelup": true,
+        "toggledelay": 0,
+        "soundminradius": 0,
+        "flipcarsuccessspeedmultiplier": 1.5,
+        "deliverycostlevel1": 0,
+        "deliverytimelevel1": 0,
+        "racewarstoggle": true,
+        "useonlinefuel": true,
+        "onlinefuelregentime": 600,
+        "enablefacebookphotoshare": true,
+        "otherlevelsenabled": false,
+        "openxenabled": false,
+        "telemetryenabled": false,
+        "onlineracetierstreakcap": 4,
+        "premiumaccounton": true,
+        "premiumaccountuseoffer": false,
+        "premiumaccountcost": 0,
+        "premiumaccountoffercost": 30,
+        "premiumaccountduration": 2592000,
+        "premiumaccountcoinsbonus": 0.25,
+        "premiumaccountxpbonus": 0.25,
+        "premiumaccountdiscount": 0.1,
+        "premiumaccountignoresfuel": true,
+        "pusoftcurdiscpercarclass0": 0.5,
+        "pusoftcurdiscpercarclass1": 0.5,
+        "pusoftcurdiscpercarclass2": 0.5,
+        "pusoftcurdiscpercarclass3": 0.5,
+        "pusoftcurdiscpercarclass4": 0.5,
+        "pusoftcurdiscpercarclass5": 0.5,
+        "puhardcurdiscpercarclass0": 0.5,
+        "puhardcurdiscpercarclass1": 0.5,
+        "puhardcurdiscpercarclass2": 0.5,
+        "puhardcurdiscpercarclass3": 0.5,
+        "puhardcurdiscpercarclass4": 0.5,
+        "puhardcurdiscpercarclass5": 0.5,
+        "rwdriftdiff": 1.15,
+        "difficultyharddrift": 120,
+        "perfectlaunchboostduration": 3,
+        "perfectlaunchboosttorque": [
+          95,
+          95,
+          95,
+          95,
+          95
+        ],
+        "perfectdriftboosttorque": [
+          90,
+          90,
+          90,
+          90,
+          90
+        ],
+        "softcurrencycarclassmultiplier": [
+          0.5,
+          0.5,
+          0.5,
+          0.5,
+          0.5,
+          0.5
+        ],
+        "hardcurrencycarclassmultiplier": [
+          0.5,
+          0.5,
+          0.5,
+          0.5,
+          0.5,
+          0.5
+        ],
+        "racetrialstoggle": true,
+        "tournamentsenabled": true,
+        "racewarschallengeprobablities": [
+          100,
+          100,
+          100,
+          100,
+          100,
+          100
+        ]
+      }
+    }
+  ]
+}
