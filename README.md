@@ -21,7 +21,7 @@ Please make regular backups of your `savedata/` folder.
 
 ## Repository Structure
 - `server.js`, `handlers/`, `utils/`, `jsonresponses/` — Core server implementation and game data.
-- `client/v4.1.2/Assembly-CSharp.dll` — Pre-patched client assembly for **Android Retail Build 4.1.2 (4.1.50541)** configured for local server connection.
+- `client/v4.1.2/Assembly-CSharp.dll` — Pre-patched client assembly for **Android Retail Build 4.1.2** configured for local server connection.
 
 ---
 
@@ -38,18 +38,11 @@ The included `client/v4.1.2/Assembly-CSharp.dll` is pre-patched with the local t
    - Search for all occurrences of **`192.168.1.167`** (in the Sparx endpoint URLs such as `http://192.168.1.167` and `https://192.168.1.167`).
    - Replace **`192.168.1.167`** with your own IP address or domain and save the file *(note: if editing with a hex editor instead of dnSpy, ensure the replacement string is not longer than `192.168.1.167`)*.
 3. **Install into the APK**:
-   - Open your **v4.1.2 (4.1.50541)** APK with **MT Manager** (Android) or an archive manager on PC.
+   - Open your **v4.1.2** APK with **MT Manager** (Android) or an archive manager on PC.
    - Replace `assets/bin/Data/Managed/Assembly-CSharp.dll` inside the APK with your edited file.
    - Re-sign the APK (in MT Manager: **Function -> Sign**) and install it on your device.
 
 ---
-
-## Usage
-
-```bash
-npm install
-node server.js
-```
 
 ### Optional Flags
 * `--silent` — entirely silent startup
