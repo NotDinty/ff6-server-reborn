@@ -13,7 +13,7 @@ Please make regular backups of your `savedata/` folder.
 ## Key Additions & Features
 - **Full v4.1.2 & v3.4.1 Support**: Automatic client version detection with isolated tuning, car rosters, and 30-day login rewards (`loginrewards`).
 - **Live Events (1000-Hour Timer)**: Dynamic **Race Wars** and **Racing Trials** events starting with a 1000-hour countdown upon server boot, complete with persistent win streaks and milestone rewards.
-- **Online Racing & AI Opponents**: Class- and target-time-matched opponents with randomized visual styling (paints, wheels, window tint, and brake calipers).
+- **Online Racing & AI Opponents**: Class- and target-time-matched opponents with randomized visual styling (paints and wheels).
 - **Gacha, Dealership & Economy**: Working Gacha crates (`/gacha/refresh`, `/gacha/getTokens`), full 6-tier car dealership (including movie/prize cars), free VIP membership, and currency balance validation (`nsf` handling).
 - **Account System**: Registration, login, and automatic guest-to-account save migration (`migrateSave`).
 
@@ -74,7 +74,7 @@ node server.js
 * **Android Retail Build 3.5.2** – Good compatibility.
 * **Android Retail Build 3.6.0** – Good compatibility.
 * **Android Retail Build 4.0.3** – Good compatibility.
-* **Android Retail Build 4.1.2 (4.1.50541)** – Good compatibility (with patched `Assembly-CSharp.dll`).
+* **Android Retail Build 4.1.2** – Good compatibility (with patched `Assembly-CSharp.dll`).
 * **Windows 8.1/WinRT Retail Build 4.1.2** – Experimental.
 
 ---
