@@ -2,7 +2,7 @@
 
 **Custom Private Server for Fast & Furious 6: The Game**
 
-> Based on the original **ff6-server** project v0.1.3, extended with full support for **v4.1.2** and **v3.4.1**, live events, online matchmaking, Gacha, and economy systems.
+> Based on the original **ff6-server** project v0.1.3, extended with full support for **v4.1.2** and **v3.4.1**, live events, online matchmaking, Tej's Crates, and economy systems.
 
 This server is built with Node.js 10+ in mind. Node.js versions 10 to 25 have been tested as working with no issues.<br>
 I do not recommend exposing this server to the public web yet, as it is designed primarily for local/private play.
@@ -14,7 +14,7 @@ Please make regular backups of your `savedata/` folder.
 - **Full v4.1.2 & v3.4.1 Support**: Automatic client version detection with isolated tuning, car rosters, and 30-day login rewards (`loginrewards`).
 - **Live Events (1000-Hour Timer)**: Dynamic **Race Wars** and **Racing Trials** events starting with a 1000-hour countdown upon server boot, complete with persistent win streaks and milestone rewards.
 - **Online Racing & AI Opponents**: Class- and target-time-matched opponents with randomized visual styling (paints and wheels).
-- **Gacha, Dealership & Economy**: Working Gacha crates (`/gacha/refresh`, `/gacha/getTokens`), full 6-tier car dealership (including movie/prize cars), free VIP membership, and currency balance validation (`nsf` handling).
+- **Tej's Crates, Dealership & Economy**: Working Tej's Crates (`/gacha/refresh`, `/gacha/getTokens`), full 6-tier car dealership (including movie/prize cars), free VIP membership, and currency balance validation (`nsf` handling).
 - **Account System**: Registration, login, and automatic guest-to-account save migration (`migrateSave`).
 
 ---
