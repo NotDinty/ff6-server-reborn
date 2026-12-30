@@ -31,7 +31,6 @@ You will need to patch the game file you plan on using with your local IP (and r
 
 ### What Was Modified in `Assembly-CSharp.dll` (Android v4.1.2)
 - **60 FPS Unlocked**: Removed the default 30 FPS framerate cap so the game runs smoothly at **60 FPS** on modern Android devices.
-- **Custom Server Redirect**: Pointed all Sparx API and CDN endpoints to the local server address (`192.168.1.167`).
 
 The included `client/v4.1.2/Assembly-CSharp.dll` is pre-patched with the local test IP **`192.168.1.167`**. To connect to your own server IP or domain:
 
@@ -39,7 +38,6 @@ The included `client/v4.1.2/Assembly-CSharp.dll` is pre-patched with the local t
    - Check the local IPv4 address of the device running the server (e.g., `192.168.x.x` via `ifconfig` / `ip a` in Termux or `ipconfig` on Windows).
 2. **Edit `Assembly-CSharp.dll`**:
    - Open `client/v4.1.2/Assembly-CSharp.dll` in **dnSpy** (Windows) or an IL/hex editor.
-   - Search for all occurrences of **`192.168.1.167`** (in the Sparx endpoint URLs such as `http://192.168.1.167` and `https://192.168.1.167`).
    - Replace **`192.168.1.167`** with your own IP address or domain and save the file *(note: if editing with a hex editor instead of dnSpy, ensure the replacement string is not longer than `192.168.1.167`)*.
 3. **Install into the APK**:
    - Open your **v4.1.2** APK with **MT Manager** (Android) or an archive manager on PC.
