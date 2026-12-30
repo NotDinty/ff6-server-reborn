@@ -29,6 +29,10 @@ Please make regular backups of your `savedata/` folder.
 
 You will need to patch the game file you plan on using with your local IP (and replace the SSL certificate in the game asset files if using HTTPS on older builds).
 
+### What Was Modified in `Assembly-CSharp.dll` (Android v4.1.2)
+- **60 FPS Unlocked**: Removed the default 30 FPS framerate cap so the game runs smoothly at **60 FPS** on modern Android devices.
+- **Custom Server Redirect**: Pointed all Sparx API and CDN endpoints to the local server address (`192.168.1.167`).
+
 The included `client/v4.1.2/Assembly-CSharp.dll` is pre-patched with the local test IP **`192.168.1.167`**. To connect to your own server IP or domain:
 
 1. **Find Your Server IP Address**:
